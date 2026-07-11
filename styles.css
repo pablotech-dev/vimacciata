@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Adaptación de colores a La Vimacchiata (Rosa sillas + Marrón Logo) */
+  --primary-color: #d28fa6;       /* Rosa empolvado (Sillas) */
+  --primary-hover: #b87a8f;       
+  --dark-color: #2b211d;          /* Marrón oscuro profundo (Logo / Mesas) */
+  --light-bg: #f9f6f5;            /* Blanco roto muy cálido */
+  --white: #ffffff;
+  --text-main: #4a3e39;           /* Texto gris oscuro/marrón */
+  --text-muted: #7d6e67;          
+  
+  --font-heading: 'Lora', serif;
+  --font-main: 'Plus Jakarta Sans', sans-serif;
+  --max-width: 1100px;            
+  --border-radius: 12px;          
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  --shadow: 0 10px 30px rgba(43, 33, 29, 0.06); 
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body { font-family: var(--font-main); color: var(--text-main); line-height: 1.7; background-color: var(--white); font-size: 16px; }
+h1, h2, h3 { font-family: var(--font-heading); color: var(--dark-color); font-weight: 600; line-height: 1.25; }
+.container { max-width: var(--max-width); margin: auto; padding: 90px 20px; }
+.section-header { text-align: center; max-width: 650px; margin: 0 auto 50px auto; }
+.section-header h2 { font-size: 40px; margin-bottom: 12px; position: relative; display: inline-block; }
+.section-header p { color: var(--text-muted); font-size: 17px; }
+
+.section { background-color: var(--white); scroll-margin-top: 80px; }
+.alt { background-color: var(--light-bg); scroll-margin-top: 80px; }
+
+/* NAVBAR */
+.navbar { position: fixed; top: 0; left: 0; width: 100%; background: rgba(255, 255, 255, 0.96); backdrop-filter: blur(12px); border-bottom: 1px solid #efeae6; z-index: 1000; }
+.nav-container { max-width: var(--max-width); margin: auto; padding: 20px; display: flex; justify-content: space-between; align-items: center; }
+.logo { font-family: var(--font-main); font-size: 20px; text-decoration: none; color: var(--dark-color); font-weight: 800; letter-spacing: 0.5px; text-transform: uppercase; }
+.logo span { color: var(--primary-color); }
+.nav-links a { text-decoration: none; color: var(--text-main); margin-left: 25px; font-weight: 500; font-size: 15px; transition: var(--transition); }
+.nav-links a:hover { color: var(--primary-color); } 
+.nav-links a.highlight-link { background: var(--primary-color); color: white; padding: 6px 14px; border-radius: 20px; }
+.menu-toggle { display: none; background: none; border: none; font-size: 28px; cursor: pointer; color: var(--dark-color); }
+
+/* HERO */
+.hero-cafe { padding: 160px 0 80px 0; background: linear-gradient(180deg, #ffffff 0%, var(--light-bg) 100%); }
+.hero-grid { display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 50px; align-items: center; }
+.tag-cafe { display: inline-block; background-color: #efeae6; color: var(--dark-color); padding: 6px 14px; border-radius: 4px; font-size: 13px; font-weight: 600; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 0.5px;}
+.hero-text h1 { font-size: 48px; margin-bottom: 20px; }
+.hero-text p.sub { color: var(--text-muted); font-size: 18px; margin-bottom: 35px; }
+.hero-actions { display: flex; gap: 15px; }
+
+/* BOTONES */
+.btn { display: inline-block; padding: 14px 28px; text-decoration: none; border-radius: 6px; font-size: 15px; font-weight: 600; transition: var(--transition); text-align: center; border: none; cursor: pointer; }
+.btn-primary { background-color: var(--dark-color); color: var(--white); }
+.btn-primary:hover { background-color: var(--primary-hover); transform: translateY(-2px); }
+.btn-secondary { background-color: transparent; color: var(--dark-color); border: 2px solid var(--dark-color); }
+.btn-secondary:hover { background-color: var(--dark-color); color: var(--white); }
+
+.hero-img { width: 100%; height: 440px; object-fit: cover; border-radius: var(--border-radius); box-shadow: 0 15px 35px rgba(43,33,29,0.06); }
+
+/* CARTA REDUCIDA */
+.grid-menu { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 30px; }
+.menu-card { background: var(--white); border-radius: var(--border-radius); border: 1px solid #efeae6; overflow: hidden; box-shadow: var(--shadow); display: flex; flex-direction: column; transition: var(--transition); }
+.menu-card:hover { border-color: var(--primary-color); transform: translateY(-5px); }
+.menu-img { width: 100%; height: 200px; object-fit: cover; }
+.menu-content { padding: 25px; display: flex; flex-direction: column; flex-grow: 1; }
+.menu-title-row { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 5px; }
+.menu-title-row h3 { font-size: 22px; color: var(--dark-color); }
+.menu-content p { color: var(--text-muted); font-size: 15px; margin-top: 10px; }
+
+/* BANNER PROMOCIONAL (Click & Collect) */
+.promo-banner { background-color: var(--dark-color); color: var(--white); padding: 70px 20px; text-align: center; }
+.promo-content { padding: 0; max-width: 700px; margin: auto; }
+.promo-text h2 { color: var(--white); font-size: 32px; margin-bottom: 15px; }
+.promo-text p { color: #d1c8c3; margin-bottom: 30px; font-size: 18px; }
+
+/* CONTACTO Y HORARIOS */
+.grid-contact-block { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 40px; align-items: start; }
+.hours-box { background: var(--white); padding: 40px; border-radius: var(--border-radius); border: 1px solid #efeae6; box-shadow: var(--shadow); }
+.hours-box h3 { font-size: 24px; margin-bottom: 20px; }
+.hours-list { list-style: none; margin-bottom: 30px; }
+.hours-list li { display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #f4f0ed; font-size: 15px; }
+.hours-list li strong { color: var(--dark-color); text-align: right;}
+.hours-list li span { font-weight: 500; color: var(--text-muted); }
+
+.takeaway-box { border-top: 2px dashed #efeae6; padding-top: 25px; }
+.takeaway-box h4 { font-family: var(--font-heading); font-size: 20px; margin-bottom: 8px; color: var(--dark-color); }
+.takeaway-box p { font-size: 15px; color: var(--text-muted); margin-bottom: 10px; }
+
+.btn-whatsapp-cafe { display: inline-block; background-color: #25D366; color: white; padding: 12px 24px; text-align: center; border-radius: 6px; text-decoration: none; font-weight: 600; font-size: 15px; transition: var(--transition); }
+.btn-whatsapp-cafe.large { font-size: 18px; padding: 16px 32px; border-radius: 8px; }
+.btn-whatsapp-cafe:hover { background-color: #1ebe57; transform: translateY(-2px); box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3); }
+
+/* MAPA */
+.map-wrapper { border-radius: var(--border-radius); overflow: hidden; border: 1px solid #efeae6; box-shadow: var(--shadow); height: 100%; min-height: 400px; }
+.map { width: 100%; height: 100%; border: 0; display: block; }
+
+/* FOOTER */
+.footer { background: var(--dark-color); color: #d1c8c3; font-size: 14px; text-align: center; border-top: 1px solid #1a1411; }
+.footer-content { padding: 40px 20px; max-width: var(--max-width); margin: auto; }
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .menu-toggle { display: block; }
+  .nav-links { display: none; flex-direction: column; position: absolute; top: 100%; left: 0; width: 100%; background: #ffffff; padding: 20px; border-bottom: 1px solid #efeae6; box-shadow: 0 10px 20px rgba(0,0,0,0.05); }
+  .nav-links.active { display: flex; }
+  .nav-links a { margin-left: 0; font-size: 16px; padding: 12px 0; border-bottom: 1px solid #f9f6f5; width: 100%; }
+  .nav-links a.highlight-link { border-radius: 0; background: transparent; color: var(--primary-color); font-weight: bold; }
+  
+  .container { padding: 60px 20px; }
+  .section-header h2 { font-size: 32px; }
+  .hero-grid { grid-template-columns: 1fr; text-align: center; gap: 30px; }
+  .hero-text h1 { font-size: 34px; }
+  .hero-actions { flex-direction: column; }
+  .btn { width: 100%; }
+  
+  .grid-menu, .grid-contact-block { grid-template-columns: 1fr; }
+  
+  .hours-list li { flex-direction: column; text-align: center; gap: 5px; }
+  .hours-list li strong { text-align: center; }
+  .map-wrapper { height: 300px; }
+}
