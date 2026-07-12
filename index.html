@@ -87,3 +87,182 @@
               <h3>Nuestro Café</h3>
             </div>
             <p>La base de lo que somos. Preparado con mimo para que el primer sorbo te arregle el día.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-time="afternoon" style="flex: 1 1 300px;">
+          <img src="https://images.unsplash.com/photo-1515589656686-907106821360?auto=format&fit=crop&w=400&q=80" alt="Especial de Matcha" width="400" height="200" loading="lazy" class="menu-img">
+          <div class="menu-content">
+            <div class="menu-title-row">
+              <h3>Especial con Matcha</h3>
+            </div>
+            <span class="diet-tag">🍵 Novedad</span>
+            <p>Que no cunda el pánico. Lo habéis pedido y aquí lo tenéis. Suave, vibrante y delicioso.</p>
+          </div>
+        </div>
+
+        <div class="menu-card" data-time="afternoon" style="flex: 1 1 300px;">
+          <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=400&q=80" alt="Dulce de Pistacho" width="400" height="200" loading="lazy" class="menu-img">
+          <div class="menu-content">
+            <div class="menu-title-row">
+              <h3>Dulce con Pistacho</h3>
+            </div>
+            <span class="diet-tag">🥜 Favorito</span>
+            <p>Ese toque crujiente e inconfundible del pistacho en una creación que te va a encantar.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center" style="margin-top: 50px;">
+        <a href="carta.html" class="btn btn-secondary">📖 Descubrir la Carta Completa</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="ambiente" class="section alt">
+    <div class="container grid-2col">
+      <div class="info-content">
+        <h2>Nuestro Objetivo</h2>
+        <p>En La Vimacchiata café hacemos las cosas de manera sencilla pero honesta.</p>
+        <blockquote class="cafe-quote">"Justificar cada euro que te cobramos es nuestro objetivo ¿Y como intentamos hacerlo? Pues tratándote de pura madre y sirviendo cosas que nos gustan."</blockquote>
+      </div>
+      <div class="info-image">
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=500&q=80" alt="Interior acogedor de La Vimacchiata" width="500" height="600" loading="lazy" style="width:100%; height: auto; border-radius: 12px; box-shadow: var(--shadow);">
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="section alt">
+    <div class="container">
+      <div class="section-header">
+        <h2>Ven a vernos</h2>
+        <p>C/ Obispo Rocamora, 15, 03300 Orihuela, Alicante</p>
+      </div>
+      
+      <div class="grid-contact-block">
+        <div class="hours-box">
+          <h3>🕒 Horarios</h3>
+          <ul class="hours-list">
+            <li><span>Lunes a Jueves:</span> <strong>07:00 – 14:00 | 17:00 – 22:00</strong></li>
+            <li><span>Viernes:</span> <strong>07:00 – 14:00 | 17:00 – 23:30</strong></li>
+            <li><span>Sábados:</span> <strong>08:00 – 14:30 | 17:00 – 23:30</strong></li>
+            <li><span>Domingos:</span> <strong>08:30 – 14:00 | 17:00 – 22:00</strong></li>
+          </ul>
+          
+          <div class="takeaway-box">
+            <h4>📞 Pedidos para llevar</h4>
+            <p>¿Vas con el tiempo justo? Llámanos directamente, dinos qué quieres y a qué hora pasas. Lo tendremos listo y caliente al llegar.</p>
+            <a href="tel:+34688794604" class="btn btn-primary" style="display: block; width: 100%; text-align: center; margin-top: 15px; font-size: 16px;">
+              Llamar al 688 79 46 04
+            </a>
+          </div>
+        </div>
+        
+        <div class="map-wrapper">
+          <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3137.9866115998!2d-0.9482!3d38.0838!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzjCsDA1JzAxLjciTiAwwrA1NiczMy41Ilc!5e0!3m2!1ses!2ses!4v1699999999999!5m2!1ses!2ses" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación de La Vimacchiata en Google Maps"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>© 2026 LA VIMACCHIATA CAFÉ. Tratándote de pura madre.</p>
+      <div class="footer-legal-links">
+        <a href="#">Aviso Legal</a> | 
+        <a href="#">Política de Privacidad</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // --- Menú Móvil ---
+    const menuToggle = document.querySelector('.menu-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    const navItems = document.querySelectorAll('.nav-links a');
+    
+    menuToggle.addEventListener('click', () => { 
+      const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
+      menuToggle.setAttribute('aria-expanded', !isExpanded);
+      navLinks.classList.toggle('active'); 
+    });
+
+    navItems.forEach(link => { 
+      link.addEventListener('click', () => { 
+        navLinks.classList.remove('active'); 
+        menuToggle.setAttribute('aria-expanded', 'false');
+      }); 
+    });
+
+    // --- Carta Dinámica Sensible al Tiempo ---
+    function sortDynamicMenu() {
+      const currentHour = new Date().getHours();
+      const isMorning = currentHour >= 6 && currentHour < 13; // De 6:00 a 13:00 es mañana
+      const cards = document.querySelectorAll('.menu-card');
+      const msg = document.getElementById('dynamic-menu-msg');
+
+      if (isMorning) {
+        msg.innerHTML = '☕ Para los madrugadores';
+        cards.forEach(card => {
+          if (card.dataset.time === 'morning') card.style.order = "1";
+          else card.style.order = "2";
+        });
+      } else {
+        msg.innerHTML = '✨ Ideal para el tardeo';
+        cards.forEach(card => {
+          if (card.dataset.time === 'afternoon') card.style.order = "1";
+          else card.style.order = "2";
+        });
+      }
+    }
+
+    // --- Indicador de Estado en Vivo ---
+    function checkLiveStatus() {
+      const now = new Date();
+      const day = now.getDay(); // 0 = Dom, 1 = Lun...
+      const minutesNow = now.getHours() * 60 + now.getMinutes();
+
+      // Formato: [aperturaM, cierreM, aperturaT, cierreT, txtCierre]
+      // L a J: 7-14, 17-22 | V: 7-14, 17-23:30 | S: 8-14:30, 17-23:30 | D: 8:30-14, 17-22
+      const schedules = {
+        1: { m: [420, 840], t: [1020, 1320], text: '22:00' },
+        2: { m: [420, 840], t: [1020, 1320], text: '22:00' },
+        3: { m: [420, 840], t: [1020, 1320], text: '22:00' },
+        4: { m: [420, 840], t: [1020, 1320], text: '22:00' },
+        5: { m: [420, 840], t: [1020, 1410], text: '23:30' },
+        6: { m: [480, 870], t: [1020, 1410], text: '23:30' },
+        0: { m: [510, 840], t: [1020, 1320], text: '22:00' }
+      };
+
+      const today = schedules[day];
+      let isOpen = false;
+      let closesAt = today.text;
+
+      // Check si está dentro del turno de mañana o de tarde
+      if ((minutesNow >= today.m[0] && minutesNow < today.m[1]) || 
+          (minutesNow >= today.t[0] && minutesNow < today.t[1])) {
+        isOpen = true;
+        if(minutesNow < today.m[1]) closesAt = "14:00"; // Si es por la mañana, indica cierre a mediodía
+      }
+
+      const badge = document.getElementById("live-status");
+      const textSpan = document.getElementById("status-text");
+
+      if (isOpen) {
+        badge.className = "status-badge status-open";
+        textSpan.innerHTML = `¡Estamos abiertos! Cerramos a las ${closesAt}`;
+      } else {
+        badge.className = "status-badge status-closed";
+        textSpan.innerHTML = `Ahora mismo estamos cerrados.`;
+      }
+    }
+
+    // Inicializar funciones automáticas al cargar la página
+    window.addEventListener('DOMContentLoaded', () => {
+      sortDynamicMenu();
+      checkLiveStatus();
+      setInterval(checkLiveStatus, 60000); 
+    });
+  </script>
+</body>
+</html>
