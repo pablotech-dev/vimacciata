@@ -5,13 +5,59 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>La Vimacchiata café | Orihuela</title>
   
-  <meta name="description" content="Justificar cada euro que te cobramos es nuestro objetivo. Café de especialidad y comida deliciosa en el corazón de Orihuela.">
+  <meta name="description" content="Cafetería en Orihuela. Justificar cada euro que te cobramos es nuestro objetivo tratándote de pura madre y sirviendo cosas que nos gustan.">
   <meta name="robots" content="index, follow">
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CafeOrCoffeeShop",
+    "name": "La Vimacchiata café",
+    "image": "https://images.unsplash.com/photo-1507133750040-4a8f57021571",
+    "url": "https://www.tudominio.es",
+    "telephone": "+34688794604",
+    "priceRange": "1-10 €",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "C/ Obispo Rocamora, 15",
+      "addressLocality": "Orihuela",
+      "addressRegion": "Alicante",
+      "postalCode": "03300",
+      "addressCountry": "ES"
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+        "opens": "07:00",
+        "closes": "22:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Friday",
+        "opens": "07:00",
+        "closes": "23:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "08:00",
+        "closes": "23:30"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Sunday",
+        "opens": "08:30",
+        "closes": "22:00"
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
 
@@ -21,9 +67,9 @@
       <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false">☰</button>
       <div class="nav-links">
         <a href="#filosofia">Nuestra Filosofía</a>
-        <a href="#carta">Carta</a>
-        <a href="#express" class="highlight-link">⚡ Click & Collect</a>
-        <a href="#contacto">Horarios</a>
+        <a href="carta.html">Nuestra Carta</a> 
+        <a href="#ambiente">El Espacio</a>
+        <a href="#contacto">Horarios y Ubicación</a>
       </div>
     </div>
   </nav>
@@ -31,28 +77,36 @@
   <header class="hero-cafe">
     <div class="container hero-grid">
       <div class="hero-text">
-        <span class="tag-cafe">Cafetería · 1-10 €</span>
-        <h1>Tratarte de pura madre y servirte cosas que nos gustan.</h1>
-        <p class="sub">Justificar cada euro que te cobramos es nuestro principal objetivo. Un espacio en Orihuela diseñado para disfrutar sin prisas de un buen café y comida deliciosa.</p>
+        <span class="tag-cafe">Cafetería de Especialidad</span>
+        <h1>Tratándote de pura madre</h1>
+        <p class="sub">Sirviendo cosas que nos gustan. Porque justificar cada euro que te cobramos es nuestro principal objetivo.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#express">Pedir para Recoger</a> 
+          <a class="btn btn-primary" href="carta.html">Ver la carta completa</a> 
           <a class="btn btn-secondary" href="#contacto">¿Dónde estamos?</a>
         </div>
       </div>
       <div class="hero-image-container">
-        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=600&q=80" alt="Interior de La Vimacchiata café" class="hero-img">
+        <img src="https://images.unsplash.com/photo-1507133750040-4a8f57021571?auto=format&fit=crop&w=600&q=80" alt="Barista preparando café en La Vimacchiata" width="600" height="440" class="hero-img">
       </div>
     </div>
   </header>
 
-  <section id="express" class="section promo-banner">
-    <div class="container promo-content">
-      <div class="promo-text">
-        <h2>⚡ Sáltate la cola de la mañana</h2>
-        <p>¿Vas con prisa a trabajar? Pide tu café y desayuno de camino por WhatsApp. Te lo preparamos para que solo tengas que entrar, recoger y disfrutar.</p>
+  <section id="filosofia" class="section-features">
+    <div class="container grid-features">
+      <div class="feature-item">
+        <div class="feature-icon">🙌</div>
+        <h3>Atención de primera</h3>
+        <p>Nuestro objetivo es que te vayas más contento de lo que entraste. Aquí te tratamos como te mereces.</p>
       </div>
-      <div style="margin-top: 20px;">
-        <a href="https://wa.me/34688794604?text=¡Hola!%20Quería%20hacer%20un%20pedido%20Express%20para%20recoger%20en%2010%20minutos:%20" target="_blank" class="btn btn-whatsapp-cafe large">Pedir por WhatsApp Ahora</a>
+      <div class="feature-item">
+        <div class="feature-icon">🍵</div>
+        <h3>Nuevas Tendencias</h3>
+        <p>Que no cunda el pánico, siempre estamos innovando. Tendremos algo con matcha y algo con pistacho esperándote.</p>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">✨</div>
+        <h3>Precios Justos</h3>
+        <p>Con un rango de 1 a 10 €, queremos que cada céntimo que inviertas en tu taza valga totalmente la pena.</p>
       </div>
     </div>
   </section>
@@ -60,40 +114,61 @@
   <section id="carta" class="section">
     <div class="container">
       <div class="section-header">
-        <h2>Un vistazo a lo que servimos</h2>
-        <p>Porque solo te ofrecemos lo que a nosotros mismos nos encanta comer y beber.</p>
+        <h2>Lo que nos gusta servir</h2>
+        <p>Una pequeña muestra de nuestras pasiones. Y sí, hemos escuchado vuestras peticiones.</p>
       </div>
       
       <div class="grid-menu">
         <div class="menu-card">
-          <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=400&q=80" alt="Café Especialidad" class="menu-img">
+          <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=400&q=80" alt="Café de la casa" width="400" height="200" loading="lazy" class="menu-img">
           <div class="menu-content">
             <div class="menu-title-row">
-              <h3>Café de Especialidad</h3>
+              <h3>Nuestro Café</h3>
             </div>
-            <p>Extraído a la perfección. La base de nuestra casa para arrancar el día con buen pie.</p>
+            <p>La base de lo que somos. Preparado con mimo para que el primer sorbo te arregle el día.</p>
           </div>
         </div>
 
         <div class="menu-card">
-          <img src="https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=400&q=80" alt="Sandwiches y Tostadas" class="menu-img">
+          <img src="https://images.unsplash.com/photo-1515589656686-907106821360?auto=format&fit=crop&w=400&q=80" alt="Especial de Matcha" width="400" height="200" loading="lazy" class="menu-img">
           <div class="menu-content">
             <div class="menu-title-row">
-              <h3>Sandwiches y Tostadas</h3>
+              <h3>Especial con Matcha</h3>
             </div>
-            <p>Pan de calidad, ingredientes frescos y combinaciones como nuestro waffle con bacon y aguacate.</p>
+            <span class="diet-tag">🍵 Novedad</span>
+            <p>Que no cunda el pánico. Lo habéis pedido y aquí lo tenéis. Suave, vibrante y delicioso.</p>
           </div>
         </div>
 
         <div class="menu-card">
-          <img src="https://images.unsplash.com/photo-1517433456452-f9633a875f6f?auto=format&fit=crop&w=400&q=80" alt="Dulce" class="menu-img">
+          <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=400&q=80" alt="Dulce de Pistacho" width="400" height="200" loading="lazy" class="menu-img">
           <div class="menu-content">
             <div class="menu-title-row">
-              <h3>El toque dulce</h3>
+              <h3>Dulce con Pistacho</h3>
             </div>
-            <p>Tartas, bollería y ese bocado dulce necesario para acompañar tu taza de media tarde.</p>
+            <span class="diet-tag">🥜 Favorito</span>
+            <p>Ese toque crujiente e inconfundible del pistacho en una creación que te va a encantar.</p>
           </div>
         </div>
+      </div>
+
+      <!-- Botón añadido para ir a la carta completa -->
+      <div class="text-center" style="margin-top: 50px;">
+        <a href="carta.html" class="btn btn-secondary">📖 Descubrir la Carta Completa</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="ambiente" class="section alt">
+    <div class="container grid-2col">
+      <div class="info-content">
+        <h2>Nuestro Objetivo</h2>
+        <p>En La Vimacchiata café hacemos las cosas de manera sencilla pero honesta.</p>
+        <blockquote class="cafe-quote">"Justificar cada euro que te cobramos es nuestro objetivo ¿Y como intentamos hacerlo? Pues tratándote de pura madre y sirviendo cosas que nos gustan."</blockquote>
+      </div>
+      <div class="info-image">
+        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=500&q=80" alt="Interior acogedor de La Vimacchiata" width="500" height="600" loading="lazy" style="width:100%; height: auto; border-radius: 12px; box-shadow: var(--shadow);">
       </div>
     </div>
   </section>
@@ -107,22 +182,22 @@
       
       <div class="grid-contact-block">
         <div class="hours-box">
-          <h3>🕒 Horario</h3>
+          <h3>🕒 Horarios</h3>
           <ul class="hours-list">
             <li><span>Lunes a Jueves:</span> <strong>07:00 – 14:00 | 17:00 – 22:00</strong></li>
             <li><span>Viernes:</span> <strong>07:00 – 14:00 | 17:00 – 23:30</strong></li>
-            <li><span>Sábado:</span> <strong>08:00 – 14:30 | 17:00 – 23:30</strong></li>
-            <li><span>Domingo:</span> <strong>08:30 – 14:00 | 17:00 – 22:00</strong></li>
+            <li><span>Sábados:</span> <strong>08:00 – 14:30 | 17:00 – 23:30</strong></li>
+            <li><span>Domingos:</span> <strong>08:30 – 14:00 | 17:00 – 22:00</strong></li>
           </ul>
           <div class="takeaway-box">
             <h4>📞 Contacto</h4>
-            <p>Llámanos o escríbenos si necesitas algo especial.</p>
-            <p><strong>Teléfono:</strong> 688 79 46 04</p>
+            <p>¿Tienes dudas o quieres hacer un pedido? Escríbenos o llámanos.</p>
+            <a href="https://wa.me/34688794604" target="_blank" class="btn btn-whatsapp-cafe">WhatsApp: 688 79 46 04</a>
           </div>
         </div>
         
         <div class="map-wrapper">
-          <iframe class="map" src="https://maps.google.com/maps?q=C/+Obispo+Rocamora,+15,+03300+Orihuela,+Alicante&t=&z=15&ie=UTF8&iwloc=&output=embed" allowfullscreen="" loading="lazy"></iframe>
+          <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3137.9866115998!2d-0.9482!3d38.0838!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzjCsDA1JzAxLjciTiAwwrA1NiczMy41Ilc!5e0!3m2!1ses!2ses!4v1699999999999!5m2!1ses!2ses" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación de La Vimacchiata en Google Maps"></iframe>
         </div>
       </div>
     </div>
@@ -130,18 +205,36 @@
 
   <footer class="footer">
     <div class="container footer-content">
-      <p>© 2026 La Vimacchiata café. Orihuela.</p>
+      <p>© 2026 LA VIMACCHIATA CAFÉ. Tratándote de pura madre.</p>
+      <div class="footer-legal-links">
+        <a href="#">Aviso Legal</a> | 
+        <a href="#">Política de Privacidad</a>
+      </div>
     </div>
   </footer>
+
+  <a href="https://wa.me/34688794604" class="whatsapp-floating" target="_blank" rel="noopener" title="Escríbenos por WhatsApp">
+    <svg width="32" height="32" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg">
+      <path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.332.101 11.876c-.001 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652c1.746.943 3.71 1.444 5.71 1.447h.005c6.585 0 11.944-5.332 11.947-11.877.001-3.167-1.23-6.143-3.477-8.469zm-8.475 18.256h-.004c-1.77 0-3.504-.476-5.023-1.377l-.36-.214-3.733.974.993-3.621-.235-.373c-1.002-1.583-1.53-3.42-1.53-5.304 0-5.503 4.498-9.982 10.035-9.982 2.68 0 5.197 1.038 7.085 2.92 1.889 1.882 2.929 4.385 2.929 7.054 0 5.505-4.498 9.923-10.158 9.923zM17.55 14.16c-.302-.15-1.79-.878-2.066-.979-.276-.1-.478-.15-.678.15-.2.301-.777.979-.953 1.18-.175.2-.35.225-.652.075-1.617-.803-2.736-1.503-3.83-3.376-.231-.397-.024-.61.127-.76.134-.134.301-.35.452-.525.151-.175.201-.301.301-.502.1-.201.05-.376-.025-.525-.075-.15-.678-1.628-.928-2.228-.242-.582-.487-.502-.678-.511-.175-.008-.376-.008-.577-.008a1.11 1.11 0 0 0-.802.375c-.276.3-1.054 1.026-1.054 2.503 0 1.478 1.08 2.905 1.23 3.106.151.2 2.112 3.19 5.118 4.476 2.063.882 2.766.75 3.292.626.657-.156 2.066-.844 2.355-1.658.288-.814.288-1.512.201-1.658-.088-.147-.327-.222-.628-.371z"/>
+    </svg>
+  </a>
 
   <script>
     const menuToggle = document.querySelector('.menu-toggle');
     const navLinks = document.querySelector('.nav-links');
+    const navItems = document.querySelectorAll('.nav-links a');
     
     menuToggle.addEventListener('click', () => { 
       const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
       menuToggle.setAttribute('aria-expanded', !isExpanded);
       navLinks.classList.toggle('active'); 
+    });
+
+    navItems.forEach(link => { 
+      link.addEventListener('click', () => { 
+        navLinks.classList.remove('active'); 
+        menuToggle.setAttribute('aria-expanded', 'false');
+      }); 
     });
   </script>
 </body>
