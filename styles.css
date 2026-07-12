@@ -169,3 +169,56 @@ h1, h2, h3 {
   .menu-category-block { padding: 25px; }
   .category-title { font-size: 24px; }
 }
+
+/* ==========================================================================
+   NUEVAS FUNCIONES: ESTADO, FORMULARIO EXPRESS Y CARTA DINÁMICA
+   ========================================================================== */
+
+/* Indicador de Estado Abierto/Cerrado */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  padding: 8px 16px;
+  border-radius: 30px;
+  background: var(--white);
+  margin-bottom: 25px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  transition: var(--transition);
+}
+.status-open { color: #2e663a; border: 1px solid #c3e6cb; background-color: #f1fdf3; }
+.status-closed { color: #8b2020; border: 1px solid #f5c6cb; background-color: #fdf1f1; }
+.status-dot { width: 10px; height: 10px; border-radius: 50%; }
+.status-open .status-dot { background-color: #25D366; box-shadow: 0 0 8px rgba(37,211,102,0.5); }
+.status-closed .status-dot { background-color: #d32525; }
+
+/* Formulario Take Away Express */
+.takeaway-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+.takeaway-form select, .takeaway-form input {
+  padding: 12px;
+  border: 1px solid #ebdcd0;
+  border-radius: 6px;
+  font-family: var(--font-main);
+  font-size: 14px;
+  color: var(--text-main);
+  background-color: #faf7f2;
+}
+.takeaway-form select:focus, .takeaway-form input:focus {
+  outline: 2px solid var(--primary-color);
+}
+.takeaway-form button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
