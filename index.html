@@ -31,7 +31,6 @@
   <header class="hero-cafe">
     <div class="container hero-grid">
       <div class="hero-text">
-        <!-- 3. INDICADOR DE ESTADO EN VIVO -->
         <div id="live-status" class="status-badge">
           <span class="status-dot"></span>
           <span id="status-text">Calculando estado...</span>
@@ -43,7 +42,7 @@
         <p class="sub">Sirviendo cosas que nos gustan. Porque justificar cada euro que te cobramos es nuestro principal objetivo.</p>
         <div class="hero-actions">
           <a class="btn btn-primary" href="carta.html">Ver la carta completa</a> 
-          <a class="btn btn-secondary" href="#contacto">Hacer pedido express</a>
+          <a class="btn btn-secondary" href="#contacto">Horarios y Contacto</a>
         </div>
       </div>
       <div class="hero-image-container">
@@ -76,14 +75,11 @@
     <div class="container">
       <div class="section-header">
         <h2>Lo que nos gusta servir</h2>
-        <!-- Mensaje que cambiará por JS según la hora -->
         <span id="dynamic-menu-msg" class="diet-tag" style="margin: 0 auto 20px; display: table;">Sugerencias del momento</span>
         <p>Una pequeña muestra de nuestras pasiones. Y sí, hemos escuchado vuestras peticiones.</p>
       </div>
       
-      <!-- 2. CARTA DINÁMICA -->
       <div class="grid-menu" id="menu-grid" style="display: flex; flex-wrap: wrap; gap: 30px;">
-        <!-- Tarjeta: Mañanas -->
         <div class="menu-card" data-time="morning" style="flex: 1 1 300px;">
           <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?auto=format&fit=crop&w=400&q=80" alt="Café de la casa" width="400" height="200" loading="lazy" class="menu-img">
           <div class="menu-content">
@@ -91,222 +87,3 @@
               <h3>Nuestro Café</h3>
             </div>
             <p>La base de lo que somos. Preparado con mimo para que el primer sorbo te arregle el día.</p>
-          </div>
-        </div>
-
-        <!-- Tarjeta: Tardes -->
-        <div class="menu-card" data-time="afternoon" style="flex: 1 1 300px;">
-          <img src="https://images.unsplash.com/photo-1515589656686-907106821360?auto=format&fit=crop&w=400&q=80" alt="Especial de Matcha" width="400" height="200" loading="lazy" class="menu-img">
-          <div class="menu-content">
-            <div class="menu-title-row">
-              <h3>Especial con Matcha</h3>
-            </div>
-            <span class="diet-tag">🍵 Novedad</span>
-            <p>Que no cunda el pánico. Lo habéis pedido y aquí lo tenéis. Suave, vibrante y delicioso.</p>
-          </div>
-        </div>
-
-        <!-- Tarjeta: Tardes -->
-        <div class="menu-card" data-time="afternoon" style="flex: 1 1 300px;">
-          <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?auto=format&fit=crop&w=400&q=80" alt="Dulce de Pistacho" width="400" height="200" loading="lazy" class="menu-img">
-          <div class="menu-content">
-            <div class="menu-title-row">
-              <h3>Dulce con Pistacho</h3>
-            </div>
-            <span class="diet-tag">🥜 Favorito</span>
-            <p>Ese toque crujiente e inconfundible del pistacho en una creación que te va a encantar.</p>
-          </div>
-        </div>
-      </div>
-
-      <div class="text-center" style="margin-top: 50px;">
-        <a href="carta.html" class="btn btn-secondary">📖 Descubrir la Carta Completa</a>
-      </div>
-
-    </div>
-  </section>
-
-  <section id="ambiente" class="section alt">
-    <div class="container grid-2col">
-      <div class="info-content">
-        <h2>Nuestro Objetivo</h2>
-        <p>En La Vimacchiata café hacemos las cosas de manera sencilla pero honesta.</p>
-        <blockquote class="cafe-quote">"Justificar cada euro que te cobramos es nuestro objetivo ¿Y como intentamos hacerlo? Pues tratándote de pura madre y sirviendo cosas que nos gustan."</blockquote>
-      </div>
-      <div class="info-image">
-        <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=500&q=80" alt="Interior acogedor de La Vimacchiata" width="500" height="600" loading="lazy" style="width:100%; height: auto; border-radius: 12px; box-shadow: var(--shadow);">
-      </div>
-    </div>
-  </section>
-
-  <section id="contacto" class="section alt">
-    <div class="container">
-      <div class="section-header">
-        <h2>Ven a vernos</h2>
-        <p>C/ Obispo Rocamora, 15, 03300 Orihuela, Alicante</p>
-      </div>
-      
-      <div class="grid-contact-block">
-        <div class="hours-box">
-          <h3>🕒 Horarios</h3>
-          <ul class="hours-list">
-            <li><span>Lunes a Jueves:</span> <strong>07:00 – 14:00 | 17:00 – 22:00</strong></li>
-            <li><span>Viernes:</span> <strong>07:00 – 14:00 | 17:00 – 23:30</strong></li>
-            <li><span>Sábados:</span> <strong>08:00 – 14:30 | 17:00 – 23:30</strong></li>
-            <li><span>Domingos:</span> <strong>08:30 – 14:00 | 17:00 – 22:00</strong></li>
-          </ul>
-          
-          <!-- 1. PRE-PEDIDO INTELIGENTE POR WHATSAPP -->
-          <div class="takeaway-box">
-            <h4>🏃‍♂️ ¿Tienes prisa? Pide y recoge</h4>
-            <p>Ahórrate la cola. Pídelo ahora y tenlo listo al llegar.</p>
-            <div class="takeaway-form">
-              <select id="wa-drink">
-                <option value="" disabled selected>¿Qué te preparamos?</option>
-                <option value="un Café Espresso">Café Espresso</option>
-                <option value="un Flat White">Flat White</option>
-                <option value="un Matcha Latte">Matcha Latte</option>
-                <option value="vuestra especialidad con Pistacho">Dulce con Pistacho</option>
-              </select>
-              <select id="wa-time">
-                <option value="" disabled selected>¿Cuándo llegas?</option>
-                <option value="Llego en 5 minutos">Llego en 5 minutos</option>
-                <option value="Llego en 10 minutos">Llego en 10 minutos</option>
-                <option value="Llego en 15 minutos">Llego en 15 minutos</option>
-              </select>
-              <input type="text" id="wa-name" placeholder="Tu nombre para el vaso...">
-              <button onclick="sendWhatsAppOrder()" class="btn btn-whatsapp-cafe">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="white" xmlns="http://www.w3.org/2000/svg"><path d="M20.52 3.449C18.24 1.245 15.24 0 12.045 0 5.463 0 .104 5.332.101 11.876c-.001 2.096.549 4.14 1.595 5.945L0 24l6.335-1.652c1.746.943 3.71 1.444 5.71 1.447h.005c6.585 0 11.944-5.332 11.947-11.877.001-3.167-1.23-6.143-3.477-8.469zm-8.475 18.256h-.004c-1.77 0-3.504-.476-5.023-1.377l-.36-.214-3.733.974.993-3.621-.235-.373c-1.002-1.583-1.53-3.42-1.53-5.304 0-5.503 4.498-9.982 10.035-9.982 2.68 0 5.197 1.038 7.085 2.92 1.889 1.882 2.929 4.385 2.929 7.054 0 5.505-4.498 9.923-10.158 9.923zM17.55 14.16c-.302-.15-1.79-.878-2.066-.979-.276-.1-.478-.15-.678.15-.2.301-.777.979-.953 1.18-.175.2-.35.225-.652.075-1.617-.803-2.736-1.503-3.83-3.376-.231-.397-.024-.61.127-.76.134-.134.301-.35.452-.525.151-.175.201-.301.301-.502.1-.201.05-.376-.025-.525-.075-.15-.678-1.628-.928-2.228-.242-.582-.487-.502-.678-.511-.175-.008-.376-.008-.577-.008a1.11 1.11 0 0 0-.802.375c-.276.3-1.054 1.026-1.054 2.503 0 1.478 1.08 2.905 1.23 3.106.151.2 2.112 3.19 5.118 4.476 2.063.882 2.766.75 3.292.626.657-.156 2.066-.844 2.355-1.658.288-.814.288-1.512.201-1.658-.088-.147-.327-.222-.628-.371z"/></svg>
-                Enviar pedido al local
-              </button>
-            </div>
-          </div>
-        </div>
-        
-        <div class="map-wrapper">
-          <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3137.9866115998!2d-0.9482!3d38.0838!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzjCsDA1JzAxLjciTiAwwrA1NiczMy41Ilc!5e0!3m2!1ses!2ses!4v1699999999999!5m2!1ses!2ses" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ubicación de La Vimacchiata en Google Maps"></iframe>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <footer class="footer">
-    <div class="container footer-content">
-      <p>© 2026 LA VIMACCHIATA CAFÉ. Tratándote de pura madre.</p>
-      <div class="footer-legal-links">
-        <a href="#">Aviso Legal</a> | 
-        <a href="#">Política de Privacidad</a>
-      </div>
-    </div>
-  </footer>
-
-  <!-- LÓGICA JAVASCRIPT AUTÓNOMA -->
-  <script>
-    // --- Menú Móvil ---
-    const menuToggle = document.querySelector('.menu-toggle');
-    const navLinks = document.querySelector('.nav-links');
-    const navItems = document.querySelectorAll('.nav-links a');
-    
-    menuToggle.addEventListener('click', () => { 
-      const isExpanded = menuToggle.getAttribute('aria-expanded') === 'true';
-      menuToggle.setAttribute('aria-expanded', !isExpanded);
-      navLinks.classList.toggle('active'); 
-    });
-
-    navItems.forEach(link => { 
-      link.addEventListener('click', () => { 
-        navLinks.classList.remove('active'); 
-        menuToggle.setAttribute('aria-expanded', 'false');
-      }); 
-    });
-
-    // --- 1. Pre-pedido Inteligente por WhatsApp ---
-    function sendWhatsAppOrder() {
-      const phone = "34688794604";
-      const drink = document.getElementById("wa-drink").value;
-      const time = document.getElementById("wa-time").value;
-      const name = document.getElementById("wa-name").value.trim();
-
-      if(!drink || !time || !name) {
-        alert("Por favor, rellena tu bebida, cuándo llegas y tu nombre para prepararlo.");
-        return;
-      }
-
-      const msg = `¡Hola! Me gustaría pedir para llevar ${drink}. ${time}. Mi nombre es ${name}. ¡Gracias!`;
-      const url = `https://wa.me/${phone}?text=${encodeURIComponent(msg)}`;
-      window.open(url, '_blank');
-    }
-
-    // --- 2. Carta Dinámica Sensible al Tiempo ---
-    function sortDynamicMenu() {
-      const currentHour = new Date().getHours();
-      const isMorning = currentHour >= 6 && currentHour < 13; // De 6:00 a 13:00 es mañana
-      const cards = document.querySelectorAll('.menu-card');
-      const msg = document.getElementById('dynamic-menu-msg');
-
-      if (isMorning) {
-        msg.innerHTML = '☕ Para los madrugadores';
-        cards.forEach(card => {
-          if (card.dataset.time === 'morning') card.style.order = "1";
-          else card.style.order = "2";
-        });
-      } else {
-        msg.innerHTML = '✨ Ideal para el tardeo';
-        cards.forEach(card => {
-          if (card.dataset.time === 'afternoon') card.style.order = "1";
-          else card.style.order = "2";
-        });
-      }
-    }
-
-    // --- 3. Indicador de Estado en Vivo ---
-    function checkLiveStatus() {
-      const now = new Date();
-      const day = now.getDay(); // 0 = Dom, 1 = Lun...
-      const minutesNow = now.getHours() * 60 + now.getMinutes();
-
-      // Formato: [aperturaM, cierreM, aperturaT, cierreT, txtCierre]
-      // L a J: 7-14, 17-22 | V: 7-14, 17-23:30 | S: 8-14:30, 17-23:30 | D: 8:30-14, 17-22
-      const schedules = {
-        1: { m: [420, 840], t: [1020, 1320], text: '22:00' },
-        2: { m: [420, 840], t: [1020, 1320], text: '22:00' },
-        3: { m: [420, 840], t: [1020, 1320], text: '22:00' },
-        4: { m: [420, 840], t: [1020, 1320], text: '22:00' },
-        5: { m: [420, 840], t: [1020, 1410], text: '23:30' },
-        6: { m: [480, 870], t: [1020, 1410], text: '23:30' },
-        0: { m: [510, 840], t: [1020, 1320], text: '22:00' }
-      };
-
-      const today = schedules[day];
-      let isOpen = false;
-      let closesAt = today.text;
-
-      // Check si está dentro del turno de mañana o de tarde
-      if ((minutesNow >= today.m[0] && minutesNow < today.m[1]) || 
-          (minutesNow >= today.t[0] && minutesNow < today.t[1])) {
-        isOpen = true;
-        if(minutesNow < today.m[1]) closesAt = "14:00"; // Si es por la mañana, indica cierre a mediodía
-      }
-
-      const badge = document.getElementById("live-status");
-      const textSpan = document.getElementById("status-text");
-
-      if (isOpen) {
-        badge.className = "status-badge status-open";
-        textSpan.innerHTML = `¡Estamos abiertos! Cerramos a las ${closesAt}`;
-      } else {
-        badge.className = "status-badge status-closed";
-        textSpan.innerHTML = `Ahora mismo estamos cerrados.`;
-      }
-    }
-
-    // Inicializar funciones automáticas al cargar la página
-    window.addEventListener('DOMContentLoaded', () => {
-      sortDynamicMenu();
-      checkLiveStatus();
-      // Refrescar el estado cada minuto
-      setInterval(checkLiveStatus, 60000); 
-    });
-  </script>
-</body>
-</html>
